@@ -1,0 +1,19 @@
+name: bacheca_lavoro_backend
+description: Back-end REST per la bacheca di annunci di lavoro (Dart + shelf + SQLite).
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+dependencies:
+  crypto: ^3.0.8
+  http_parser: ^4.1.2
+  mime: ^2.1.0
+  path: ^1.9.1
+  shelf: ^1.4.3
+  shelf_router: ^1.1.5
+  sqlite3: ^3.9.2
+dev_dependencies:
+  http: ^1.6.0
+  lints: ^6.1.0
+  test: ^1.33.0
